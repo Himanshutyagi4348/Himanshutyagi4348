@@ -1,5 +1,11 @@
 <h1 align="center">Hi 👋, I'm Himanshu Tyagi</h1>
-<h3 align="center">Hi, I'm Himanshu Tyagi 👋 I’m a developer who believes strong problem-solving (DSA) is the backbone of great software. With 200+ problems solved, I continuously work on improving my logical thinking and coding skills. I build backend applications using C# and ASP.NET MVC, focusing on clean architecture, scalable systems, and efficient database design with SQL Server. Alongside development, I explore AI/ML to understand how intelligent systems can be built and integrated into real-world applications. ⚡ Tech Focus: - DSA & Problem Solving - .NET Backend Development - Database Design (SQL Server) - AI/ML (Basics & Exploration)</h3>
+<h3 align="center">I’m a passionate developer focused on building intelligent and scalable software solutions. I enjoy solving real-world problems through code and continuously improving my logical thinking through Data Structures and Algorithms (200+ problems solved).
+
+My core interest lies in mobile app development, AI/ML integration, and system-level programming, where I combine creativity with strong engineering fundamentals.
+
+I develop mobile applications (Flutter / Android) with features like OCR, face recognition, and AI-based automation, aiming to bring real-world intelligence into mobile experiences. Alongside app development, I explore Computer Vision and Machine Learning, learning how models can be integrated into practical applications.
+
+I also work with C++ for DSA and performance-critical problem solving, strengthening my understanding of memory, optimization, and core computer science concepts</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=himanshutyagi4348&label=Profile%20views&color=0e75b6&style=flat" alt="himanshutyagi4348" /> </p>
 
